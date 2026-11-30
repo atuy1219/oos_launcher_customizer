@@ -84,7 +84,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v6
 
       - name: Cache Robolectric runtime SDKs
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.m2/repository/org/robolectric/android-all-instrumented
           key: robolectric-sdk-${{ runner.os }}-${{ hashFiles('app/build.gradle.kts', 'app/src/test/**/*.kt', '.github/workflows/nightly.yml') }}
